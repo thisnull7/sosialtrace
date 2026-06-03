@@ -56,3 +56,6 @@ Run it once, and you’ll feel the power:
 ```bash
 git clone https://github.com/thisnull7/sosialtrace.git
 cd sosialtrace
+pip install -r requirements.txt
+pip install phonenumbers
+python main.py
